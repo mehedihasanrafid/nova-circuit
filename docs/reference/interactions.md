@@ -1,0 +1,8 @@
+# Reference Interactions & State Contract
+
+- **Header Search**: Typing opens instant suggestion overlay grouped by Products, Categories, and Brands; supports keyboard ArrowUp/ArrowDown/Enter/Escape, recent search persistence and clear, and submits to `/search?search=...`.
+- **Category Menu (`EXPLORE ALL` & Category Strip)**: Hover/click opens subcategory menu; mobile drawer lists all 10 categories and subcategories with keyboard Escape close.
+- **Product Card**: Clicking media/title navigates to `/product/:slug`. Quick `Add to Cart` adds default sellable SKU if single/zero-option or opens variant selection / routes to PDP for multi-option products; never nests interactive `<button>` inside `<a>`. Wishlist and Compare buttons are isolated top/bottom corner icon buttons.
+- **PDP Variant Selection**: Selecting Color updates gallery to matching color media; selecting any option resolves exact sparse SKU tuples, preserves compatible selections, clears incompatible ones with an explanation banner, and distinguishes nonexistent tuples from out-of-stock tuples.
+- **PDP Commercial Controls**: Care plan toggles respect `exclusiveGroup` rules; compatible add-on bundles attach to parent SKU; EMI modal calculates transparent demo plans; Branch Availability modal shows status (`In Stock` / `Limited` / `Out of Stock`) without exposing raw counts; Replacement Estimator computes fictional buyback value.
+- **Cart & Checkout**: Cart line identity = `skuId + sorted carePlanIds + sorted bundleIds`. Promo code and Gift Voucher are separate inputs; Gift Credit is applied as tender after total. Checkout blocks empty cart, validates fictional address/delivery/payment, supports simulated failure/retry, and enforces idempotency key so an order is created once.

@@ -1,0 +1,79 @@
+/* Measured design tokens from live Chromium inspection of https://dazzle.com.bd/ (2026-12-01)
+   Reproduced for original NOVA Circuit storefront identity. */
+:root {
+  /* Surfaces (measured rgb(255, 251, 246) warm ivory canvas) */
+  --bg-canvas: #fffbf6;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #f5f5f5;
+  --bg-warm-tint: #fdf8f2;
+  --bg-warm-soft: #faf3e8;
+  --bg-flash-band: linear-gradient(135deg, #5c3309 0%, #6d3f0e 52%, #4f2b06 100%);
+  --bg-header-dark: #111111;
+  --bg-header-glow: radial-gradient(ellipse at 28% 0%, #3d2c19 0%, #15120f 55%, #0d0d0d 100%);
+  --bg-mobile-dock: rgba(24, 21, 18, 0.94);
+
+  /* Brand accents (measured obsidian / champagne-gold / deep-bronze palette) */
+  --accent-gold: #c89d66;
+  --accent-gold-hover: #b6884e;
+  --accent-bronze: #6d3f0e;
+  --accent-price-gold: #b47b2b;
+  --accent-sand: #e8d2b5;
+  --accent-sand-hover: #dec29e;
+  --accent-dark-cta: #111111;
+  --accent-dark-cta-hover: #262626;
+
+  /* Text */
+  --text-primary: #111111;
+  --text-secondary: #575757;
+  --text-muted: #6b7280;
+  --text-on-dark: #ffffff;
+  --text-on-gold: #111111;
+
+  /* Borders */
+  --border-subtle: #e5e7eb;
+  --border-card: #ece8e1;
+  --border-warm: #deb475;
+
+  /* Semantic badges */
+  --badge-discount-bg: #ff7575;
+  --badge-discount-text: #ffffff;
+  --badge-stock-bg: #087400;
+  --badge-stock-text: #ffffff;
+  --badge-stock-inline: #03a000;
+  --badge-merch-bg: #543514;
+  --badge-merch-text: #ffffff;
+  --danger: #dc2626;
+  --warning: #b45309;
+
+  /* Typography */
+  --font-sans: 'Urbanist', 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Radii (measured) */
+  --radius-sm: 8px;
+  --radius-input: 10px;
+  --radius-md: 12px;
+  --radius-card: 18px;
+  --radius-panel: 20px;
+  --radius-tile: 24px;
+  --radius-pill: 9999px;
+
+  /* Layout */
+  --container-max: 1400px;
+  --shadow-card: 0 3px 14px rgba(17, 17, 17, 0.045);
+  --shadow-card-hover: 0 12px 28px rgba(109, 63, 14, 0.12);
+  --shadow-floating: 0 12px 32px rgba(0, 0, 0, 0.24);
+}
+
+[data-theme='dark'] {
+  --bg-canvas: #12100e;
+  --bg-surface: #1b1815;
+  --bg-surface-muted: #24201c;
+  --bg-warm-tint: #261e16;
+  --bg-warm-soft: #2c2218;
+  --text-primary: #f5f2ed;
+  --text-secondary: #c2b9ae;
+  --text-muted: #9a9084;
+  --border-subtle: #2e2924;
+  --border-card: #2c2620;
+  --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.35);
+}

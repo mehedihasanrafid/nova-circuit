@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Local demo storefront (NOVA Circuit) — not indexed by default.

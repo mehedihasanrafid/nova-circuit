@@ -1,0 +1,467 @@
+{
+  "generatedAt": "2026-12-01T12:00:00+06:00",
+  "totalAssets": 51,
+  "aiGeneratedCount": 13,
+  "proceduralCount": 38,
+  "assets": [
+    {
+      "id": "media-phone-obsidian",
+      "path": "/assets/ai/prod-phone-obsidian.jpg",
+      "alt": "NOVA Circuit Obsidian Smartphone studio view",
+      "width": 1024,
+      "height": 1024,
+      "provenance": "ai-generated",
+      "colorValueId": "obsidian"
+    },
+    {
+      "id": "media-phone-gold",
+      "path": "/assets/ai/prod-phone-gold.jpg",
+      "alt": "NOVA Circuit Champagne Gold Smartphone studio view",
+      "width": 1024,
+      "height": 1024,
+      "provenance": "ai-generated",
+      "colorValueId": "champagne"
+    },
+    {
+      "id": "media-phone-emerald",
+      "path": "/assets/ai/prod-phone-emerald.jpg",
+      "alt": "NOVA Circuit Emerald Smartphone studio view",
+      "width": 1024,
+      "height": 1024,
+      "provenance": "ai-generated",
+      "colorValueId": "emerald"
+    },
+    {
+      "id": "media-tablet",
+      "path": "/assets/ai/prod-tablet.jpg",
+      "alt": "Orbit Slate Pro Tablet studio view",
+      "width": 1024,
+      "height": 1024,
+      "provenance": "ai-generated",
+      "colorValueId": null
+    },
+    {
+      "id": "media-laptop",
+      "path": "/assets/ai/prod-laptop.jpg",
+      "alt": "Helio Forge Ultrabook Laptop studio view",
+      "width": 1024,
+      "height": 1024,
+      "provenance": "ai-generated",
+      "colorValueId": null
+    },
+    {
+      "id": "media-watch",
+      "path": "/assets/ai/prod-watch.jpg",
+      "alt": "Lumen Pulse Titanium Smart Watch studio view",
+      "width": 1024,
+      "height": 1024,
+      "provenance": "ai-generated",
+      "colorValueId": null
+    },
+    {
+      "id": "media-gadget",
+      "path": "/assets/ai/prod-gadget.jpg",
+      "alt": "PulseCore 4K Pocket Camera studio view",
+      "width": 1024,
+      "height": 1024,
+      "provenance": "ai-generated",
+      "colorValueId": null
+    },
+    {
+      "id": "media-accessory",
+      "path": "/assets/ai/prod-accessory.jpg",
+      "alt": "AmpNest 65W GaN Charger studio view",
+      "width": 1024,
+      "height": 1024,
+      "provenance": "ai-generated",
+      "colorValueId": null
+    },
+    {
+      "id": "media-sounds",
+      "path": "/assets/ai/prod-sounds.jpg",
+      "alt": "Vela ANC Wireless Earbuds studio view",
+      "width": 1024,
+      "height": 1024,
+      "provenance": "ai-generated",
+      "colorValueId": null
+    },
+    {
+      "id": "media-tv",
+      "path": "/assets/procedural/prod-tv.svg",
+      "alt": "Solis 65-inch OLED Smart TV procedural studio illustration",
+      "width": 800,
+      "height": 800,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-appliance",
+      "path": "/assets/procedural/prod-appliance.svg",
+      "alt": "Strata Smart HEPA Air Purifier procedural studio illustration",
+      "width": 800,
+      "height": 800,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-monitor",
+      "path": "/assets/ai/prod-monitor.jpg",
+      "alt": "Zenithra 32-inch 4K Creator Monitor studio view",
+      "width": 1024,
+      "height": 1024,
+      "provenance": "ai-generated",
+      "colorValueId": null
+    },
+    {
+      "id": "media-hero-launch",
+      "path": "/assets/ai/hero-launch.jpg",
+      "alt": "NOVA Circuit Seasonal Electronics Launch Showcase",
+      "width": 1344,
+      "height": 768,
+      "provenance": "ai-generated",
+      "colorValueId": null
+    },
+    {
+      "id": "media-hero-flagship",
+      "path": "/assets/ai/hero-flagship.jpg",
+      "alt": "NOVA Circuit Flagship Foldable Smartphone Showcase",
+      "width": 1344,
+      "height": 768,
+      "provenance": "ai-generated",
+      "colorValueId": null
+    },
+    {
+      "id": "media-promo-clearance",
+      "path": "/assets/ai/promo-clearance.jpg",
+      "alt": "NOVA Circuit Seasonal Clearance Devices",
+      "width": 1344,
+      "height": 768,
+      "provenance": "ai-generated",
+      "colorValueId": null
+    },
+    {
+      "id": "media-promo-audio",
+      "path": "/assets/procedural/promo-audio.svg",
+      "alt": "Vela Wireless Audio Collection Procedural Banner",
+      "width": 1344,
+      "height": 768,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-brand-nova-circuit",
+      "path": "/assets/brands/nova-circuit.svg",
+      "alt": "Nova Circuit wordmark",
+      "width": 240,
+      "height": 80,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-brand-orbit",
+      "path": "/assets/brands/orbit.svg",
+      "alt": "Orbit wordmark",
+      "width": 240,
+      "height": 80,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-brand-helio",
+      "path": "/assets/brands/helio.svg",
+      "alt": "Helio wordmark",
+      "width": 240,
+      "height": 80,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-brand-lumen",
+      "path": "/assets/brands/lumen.svg",
+      "alt": "Lumen wordmark",
+      "width": 240,
+      "height": 80,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-brand-ampnest",
+      "path": "/assets/brands/ampnest.svg",
+      "alt": "AmpNest wordmark",
+      "width": 240,
+      "height": 80,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-brand-kinetix",
+      "path": "/assets/brands/kinetix.svg",
+      "alt": "Kinetix wordmark",
+      "width": 240,
+      "height": 80,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-brand-vela",
+      "path": "/assets/brands/vela.svg",
+      "alt": "Vela wordmark",
+      "width": 240,
+      "height": 80,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-brand-solis",
+      "path": "/assets/brands/solis.svg",
+      "alt": "Solis wordmark",
+      "width": 240,
+      "height": 80,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-brand-strata",
+      "path": "/assets/brands/strata.svg",
+      "alt": "Strata wordmark",
+      "width": 240,
+      "height": 80,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-brand-aether",
+      "path": "/assets/brands/aether.svg",
+      "alt": "Aether wordmark",
+      "width": 240,
+      "height": 80,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-brand-pulsecore",
+      "path": "/assets/brands/pulsecore.svg",
+      "alt": "PulseCore wordmark",
+      "width": 240,
+      "height": 80,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-brand-zenithra",
+      "path": "/assets/brands/zenithra.svg",
+      "alt": "Zenithra wordmark",
+      "width": 240,
+      "height": 80,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-brand-voltix",
+      "path": "/assets/brands/voltix.svg",
+      "alt": "Voltix wordmark",
+      "width": 240,
+      "height": 80,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-brand-nordik",
+      "path": "/assets/brands/nordik.svg",
+      "alt": "Nordik wordmark",
+      "width": 240,
+      "height": 80,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-brand-croma",
+      "path": "/assets/brands/croma.svg",
+      "alt": "Croma wordmark",
+      "width": 240,
+      "height": 80,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-brand-tecton",
+      "path": "/assets/brands/tecton.svg",
+      "alt": "Tecton wordmark",
+      "width": 240,
+      "height": 80,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-brand-brio",
+      "path": "/assets/brands/brio.svg",
+      "alt": "Brio wordmark",
+      "width": 240,
+      "height": 80,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-brand-arca",
+      "path": "/assets/brands/arca.svg",
+      "alt": "Arca wordmark",
+      "width": 240,
+      "height": 80,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-brand-quanta",
+      "path": "/assets/brands/quanta.svg",
+      "alt": "Quanta wordmark",
+      "width": 240,
+      "height": 80,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-brand-mirex",
+      "path": "/assets/brands/mirex.svg",
+      "alt": "Mirex wordmark",
+      "width": 240,
+      "height": 80,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-article-1",
+      "path": "/assets/editorial/article-1.svg",
+      "alt": "How to Choose a Flagship Smartphone in 2026",
+      "width": 800,
+      "height": 450,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-article-2",
+      "path": "/assets/editorial/article-2.svg",
+      "alt": "Active Noise Cancellation Explained for Commuters",
+      "width": 800,
+      "height": 450,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-article-3",
+      "path": "/assets/editorial/article-3.svg",
+      "alt": "OLED vs IPS Laptops for Creative Workflows",
+      "width": 800,
+      "height": 450,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-article-4",
+      "path": "/assets/editorial/article-4.svg",
+      "alt": "Smart Watch Health Sensors: What Matters Most",
+      "width": 800,
+      "height": 450,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-article-5",
+      "path": "/assets/editorial/article-5.svg",
+      "alt": "Why GaN Fast Chargers Run Cooler and Smaller",
+      "width": 800,
+      "height": 450,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-article-6",
+      "path": "/assets/editorial/article-6.svg",
+      "alt": "OLED vs QLED Smart TVs for Bright Living Rooms",
+      "width": 800,
+      "height": 450,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-article-7",
+      "path": "/assets/editorial/article-7.svg",
+      "alt": "Turning a 12-Inch Tablet into a Travel Workstation",
+      "width": 800,
+      "height": 450,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-article-8",
+      "path": "/assets/editorial/article-8.svg",
+      "alt": "27-Inch QHD vs 32-Inch 4K for Desk Ergonomics",
+      "width": 800,
+      "height": 450,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-article-9",
+      "path": "/assets/editorial/article-9.svg",
+      "alt": "Selecting a HEPA Air Purifier by Room Size",
+      "width": 800,
+      "height": 450,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-article-10",
+      "path": "/assets/editorial/article-10.svg",
+      "alt": "Pocket 4K Action Cameras for Weekend Creators",
+      "width": 800,
+      "height": 450,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-article-11",
+      "path": "/assets/editorial/article-11.svg",
+      "alt": "Preparing Your Old Device for a Smooth Trade-In",
+      "width": 800,
+      "height": 450,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-article-12",
+      "path": "/assets/editorial/article-12.svg",
+      "alt": "When Extended Hardware Protection Makes Sense",
+      "width": 800,
+      "height": 450,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-article-13",
+      "path": "/assets/editorial/article-13.svg",
+      "alt": "Understanding Transparent Monthly Installments",
+      "width": 800,
+      "height": 450,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-article-14",
+      "path": "/assets/editorial/article-14.svg",
+      "alt": "Essential USB-C Hubs and Travel Power Kits",
+      "width": 800,
+      "height": 450,
+      "provenance": "procedural",
+      "colorValueId": null
+    },
+    {
+      "id": "media-article-15",
+      "path": "/assets/editorial/article-15.svg",
+      "alt": "Inside the NOVA Circuit Demo Experience Bar",
+      "width": 800,
+      "height": 450,
+      "provenance": "procedural",
+      "colorValueId": null
+    }
+  ]
+}

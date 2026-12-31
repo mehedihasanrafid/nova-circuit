@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <rect width="800" height="800" fill="#FFFFFF"/>
+  <ellipse cx="400" cy="672" rx="165" ry="20" fill="#000000" fill-opacity="0.09"/>
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E5E7EB"/>
+      <stop offset="35%" stop-color="#F9FAFB"/>
+      <stop offset="70%" stop-color="#F3F4F6"/>
+      <stop offset="100%" stop-color="#D1D5DB"/>
+    </linearGradient>
+  </defs>
+  <rect x="255" y="150" width="290" height="510" rx="48" fill="url(#body)" stroke="#E5E7EB" stroke-width="2"/>
+  <rect x="255" y="150" width="290" height="54" rx="28" fill="#18181B"/>
+  <rect x="285" y="164" width="230" height="12" rx="6" fill="#C89D66"/>
+  <circle cx="400" cy="275" r="38" fill="#111111"/>
+  <text x="400" y="283" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#E8D2B5">012</text>
+  <g fill="#9CA3AF" fill-opacity="0.55">
+    <rect x="295" y="380" width="210" height="8" rx="4"/>
+    <rect x="295" y="404" width="210" height="8" rx="4"/>
+    <rect x="295" y="428" width="210" height="8" rx="4"/>
+    <rect x="295" y="452" width="210" height="8" rx="4"/>
+    <rect x="295" y="476" width="210" height="8" rx="4"/>
+    <rect x="295" y="500" width="210" height="8" rx="4"/>
+    <rect x="295" y="524" width="210" height="8" rx="4"/>
+    <rect x="295" y="548" width="210" height="8" rx="4"/>
+    <rect x="295" y="572" width="210" height="8" rx="4"/>
+  </g>
+  <text x="400" y="732" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#71717A">Strata HEPA Air Care (Procedural Illustration)</text>
+</svg>
